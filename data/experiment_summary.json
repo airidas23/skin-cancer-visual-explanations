@@ -1,0 +1,50 @@
+{
+  "dataset_id": "Anwarkh1/ISIC_2019_Training_Input",
+  "target_classes": [
+    "NV",
+    "MEL",
+    "BCC",
+    "BKL",
+    "AK"
+  ],
+  "target_per_class": 800,
+  "device": "mps",
+  "training_setup": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "min_learning_rate": 1e-06,
+    "weight_decay": 0.0001,
+    "label_smoothing": 0.05,
+    "scheduler": "ReduceLROnPlateau",
+    "scheduler_factor": 0.5,
+    "scheduler_patience": 3,
+    "early_stopping_patience": 10
+  },
+  "metrics": [
+    {
+      "model": "model1",
+      "accuracy": 0.505,
+      "macro_precision": 0.5058096792077431,
+      "macro_recall": 0.5050000000000001,
+      "macro_f1": 0.5024385543488474
+    },
+    {
+      "model": "model2",
+      "accuracy": 0.5133333333333333,
+      "macro_precision": 0.5158975316121535,
+      "macro_recall": 0.5133333333333333,
+      "macro_f1": 0.5110117181148996
+    }
+  ],
+  "model1_param_count": 304613,
+  "model2_param_count": 3796421,
+  "artifacts": {
+    "dataset_examples_dir": "artifacts/dataset_examples",
+    "training_curves_dir": "artifacts/training_curves",
+    "confusion_dir": "artifacts/confusion_matrices",
+    "local_model1_dir": "artifacts/local_explanations_model1",
+    "local_model2_dir": "artifacts/local_explanations_model2",
+    "class_vis_model1_dir": "artifacts/class_visualizations_model1",
+    "class_vis_model2_dir": "artifacts/class_visualizations_model2"
+  }
+}

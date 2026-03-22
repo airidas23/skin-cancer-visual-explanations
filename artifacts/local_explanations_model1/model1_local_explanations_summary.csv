@@ -1,0 +1,11 @@
+image_id,true_class,pred_class,selection_reason,split,probability,artifact_path
+6601,NV,NV,correct_per_class,test,0.980471134185791,artifacts/local_explanations_model1/model1_image_6601_true_NV_pred_NV.png
+18031,MEL,MEL,correct_per_class,test,0.9164106845855713,artifacts/local_explanations_model1/model1_image_18031_true_MEL_pred_MEL.png
+18126,BCC,BCC,correct_per_class,test,0.6783121824264526,artifacts/local_explanations_model1/model1_image_18126_true_BCC_pred_BCC.png
+5090,BKL,BKL,correct_per_class,test,0.752381443977356,artifacts/local_explanations_model1/model1_image_5090_true_BKL_pred_BKL.png
+15923,AK,AK,correct_per_class,test,0.8557063937187195,artifacts/local_explanations_model1/model1_image_15923_true_AK_pred_AK.png
+18616,BKL,AK,misclassified,test,0.7592665553092957,artifacts/local_explanations_model1/model1_image_18616_true_BKL_pred_AK.png
+23599,AK,BCC,misclassified,test,0.7663962841033936,artifacts/local_explanations_model1/model1_image_23599_true_AK_pred_BCC.png
+20889,BKL,AK,misclassified,test,0.7374271750450134,artifacts/local_explanations_model1/model1_image_20889_true_BKL_pred_AK.png
+11699,NV,MEL,misclassified,test,0.7212958931922913,artifacts/local_explanations_model1/model1_image_11699_true_NV_pred_MEL.png
+18564,BCC,AK,misclassified,test,0.7006715536117554,artifacts/local_explanations_model1/model1_image_18564_true_BCC_pred_AK.png
